@@ -7,6 +7,11 @@
 * Krishtian Barrera Martínez
 * Carlos Tovar Bonilla
 
+## Tutor
+
+* Erick Coral
+* [ej.coral@uniandes.edu.co](mailto:ej.coral@uniandes.edu.co)
+
 ## Franja de reunión del equipo
 * Miércoles, 8:00 pm COT
 * Viernes, 8:00 pm COT
