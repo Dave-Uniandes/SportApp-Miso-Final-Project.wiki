@@ -11,6 +11,11 @@
 
 * Erick Coral [ej.coral@uniandes.edu.co](mailto:ej.coral@uniandes.edu.co)
 
+## Descripción
+* SportApp es una empresa que desea incursionar en el segmento de las aplicaciones de apoyo y gestión a deportistas no profesionales. 
+* El objetivo de  SportApp es posicionarse como un jugador principal en el segmento de las aplicaciones de salud y bienestar basadas en el deporte y la buena alimentación de sus usuarios 
+* SportApp busca diferenciarse de otras aplicaciones y plataformas ya existentes, ofreciendo servicios a usuarios latinoamericanos, pues su objetivo y público se centra principalmente en el mercado hispano parlante
+
 ## Franja de reunión del equipo
 * Miércoles, 8:00 pm COT
 * Viernes, 8:00 pm COT
