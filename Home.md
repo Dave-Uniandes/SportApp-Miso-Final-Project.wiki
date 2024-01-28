@@ -2,10 +2,10 @@
 
 ## Equipo 16
 
-* David Borrero Varona
-* Juan Camilo Hernandez Parra
-* Krishtian Barrera Martínez
-* Carlos Tovar Bonilla
+* David Borrero Varona [d.borrerov@uniandes.edu.co](mailto:d.borrerov@uniandes.edu.co)
+* Juan Camilo Hernandez Parra [jc.hernandezp1@uniandes.edu.co](mailto:jc.hernandezp1@uniandes.edu.co)
+* Krishtian Barrera Martínez [kd.barrera@uniandes.edu.co](mailto:kd.barrera@uniandes.edu.co)
+* Carlos Tovar Bonilla [c.tovarb@uniandes.edu.co](mailto:c.tovarb@uniandes.edu.co)
 
 ## Tutor
 
