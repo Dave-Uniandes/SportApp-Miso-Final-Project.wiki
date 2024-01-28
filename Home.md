@@ -9,8 +9,7 @@
 
 ## Tutor
 
-* Erick Coral
-* [ej.coral@uniandes.edu.co](mailto:ej.coral@uniandes.edu.co)
+* Erick Coral [ej.coral@uniandes.edu.co](mailto:ej.coral@uniandes.edu.co)
 
 ## Franja de reunión del equipo
 * Miércoles, 8:00 pm COT
