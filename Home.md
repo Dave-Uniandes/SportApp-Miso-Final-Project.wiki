@@ -34,3 +34,10 @@ Comunicación Colaboración Ética Calidad de trabajo
 ## Metodología de trabajo en equipo
 El equipo ha definido el horario de 8:00 pm los días miércoles y viernes, sábado a las 10:00 am y domingos a las 2:00pm para revisar las asignaciones de la semana y distribuir las tareas de los miembros del equipo.
 Las reuniones se realizarán a través de Slack y se realizará un acta donde quede consignado los temas discutidos durante la reunión y la asignación de responsabilidades. Finalmente, una vez se tenga el trabajo de la semana completo se hará una validación del cumplimiento de los ítems dado en la rubrica de la actividad y posteriormente la actividad será enviada a través de la plataforma Coursera.
+
+## Asignación de responsabilidades
+
+* David Borrero Varona: Realizar las entregas semanales en la plataforma coursera cumpliendo con las rúbricas solicitadas por el profesor y el tutor
+* Juan Camilo Hernandez Parra: Revisar que los repositorios se encuentren actualizados en todo momento
+* Krishtian Barrera Martínez: Validar que las personas involucradas tengan acceso en todo momento a los elementos del repositorio
+* Carlos Tovar Bonilla: Revisar que los entregables estén completos y listos para hacer entregados.
