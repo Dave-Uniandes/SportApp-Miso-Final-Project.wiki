@@ -8,3 +8,5 @@
 [VIDEO EN VOICE THREAD](https://uniandes.voicethread.com/myvoice/thread/26173862)
 ### ACTA DE CONSTITUCIÓN
 [ACTA CONSTITUCIÓN](https://uniandes-my.sharepoint.com/personal/jc_hernandezp1_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjc%5Fhernandezp1%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%201%2FSemana%201%2FActa%2Dde%2DConstitucion%2Epdf&parent=%2Fpersonal%2Fjc%5Fhernandezp1%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%201%2FSemana%201&ga=1)
+
+[CNCC7titRHeTyJsiIsZx7g_ec096840900d41ae97c0d80da1ada5f1_Plantilla-Acta-de-Constitucion.pdf](https://github.com/Dave-Uniandes/SportApp-Miso-Final-Project/files/14079533/CNCC7titRHeTyJsiIsZx7g_ec096840900d41ae97c0d80da1ada5f1_Plantilla-Acta-de-Constitucion.pdf)
