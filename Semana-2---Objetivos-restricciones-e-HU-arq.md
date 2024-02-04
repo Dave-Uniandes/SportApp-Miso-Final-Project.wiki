@@ -6,7 +6,7 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 
 
 | OBJETIVO DE NEGOCIO |
-|-- | --|
+|--|
 
 
 
