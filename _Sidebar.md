@@ -1,7 +1,7 @@
 # Semana 1
 
 * Index.
-* Épicas.
+* [Épicas](EPICAS).
 * Link documentos Entrega semana.
 
 # Semana 2
