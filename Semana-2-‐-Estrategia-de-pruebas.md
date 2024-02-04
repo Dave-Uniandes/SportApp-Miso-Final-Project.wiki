@@ -3,13 +3,13 @@
 ### Aplicación bajo pruebas
 
 **1.1.** **Nombre de la aplicación:** SportAPP. <br/>
-**1.2.** **Versión:** 1.0.0  </br>
-**1.3.** **Descripción:**   </br>
-**1.4.** **Funcionaldiades core:**  </br>
-**1.5.** **Diagrama arquitectura**: [Diagrama de arquitectura SportApp]() </br>
-**1.6.** **Diagrama de context**: [Diagrama de arquitectura SportApp]() </br>
-**1.7.** **Modelo de datos**: [Diagrama de arquitectura SportApp]() </br>
-**1.8.** **Modelo de GUI**: [Diagrama de arquitectura SportApp]() </br>
+**1.2.** **Versión:** 1.0.0. <br/>
+**1.3.** **Descripción:**   . <br/>
+**1.4.** **Funcionaldiades core:**  . <br/>
+**1.5.** **Diagrama arquitectura**: [Diagrama de arquitectura SportApp]() . <br/>
+**1.6.** **Diagrama de context**: [Diagrama de arquitectura SportApp](). <br/>
+**1.7.** **Modelo de datos**: [Diagrama de arquitectura SportApp]() . <br/>
+**1.8.** **Modelo de GUI**: [Diagrama de arquitectura SportApp]() . <br/>
 
 ### Contexto de la estrategia de pruebas.
 
