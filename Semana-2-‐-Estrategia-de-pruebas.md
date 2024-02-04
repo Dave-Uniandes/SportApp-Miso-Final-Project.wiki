@@ -25,15 +25,15 @@
 
 ### Contexto de la estrategia de pruebas.
 
-2.1. **Objetivos:** Los objetivos a alcanzar en el periodo de pruebas se listan a continuación : <br/>
+**2.1.** **Objetivos:** Los objetivos a alcanzar en el periodo de pruebas se listan a continuación : <br/>
 
 * Realizar pruebas exploratorias sobre las funcionalidades liberadas.
 * Realizar pruebas automatizadas sobre la GUI.
 * Construir pruebas E2E verificando las funcionalidades de la plataforma, para diversificar las pruebas y lograr una cobertura de escenarios alta. 
 * Realizar pruebas unitarias al 90% sobre los componentes garantizando la calidad de código.
 
-2.2. **Duración de la iteración de pruebas:** 14 Semanas <br/><br/>
-2.3. **Presupuesto de pruebas:** <br/><br/>
+**2.2.** **Duración de la iteración de pruebas:** 14 Semanas <br/><br/>
+**2.3.** **Presupuesto de pruebas:** <br/><br/>
 A continuación se detalla el presupuesto empleado en el proyecto. 
 
 &nbsp;2.3.1. **Recursos humanos:** <br/>
@@ -68,11 +68,9 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 | AWS ECS GB Memoria | 4GB por 300H | 0,004445 | 1.4 |
 | -- | -- | TOTAL | 12.4 USD |
 
-2.4.** TNT (Técnicas, niveles y tipos) de pruebas: **<br/><br/>
+**2.4.** ** TNT (Técnicas, niveles y tipos) de pruebas: **<br/><br/>
 
-
-
-2.5. **Distribución de esfuerzo:** <br/><br/>
+**2.5.** **Distribución de esfuerzo:** <br/><br/>
 
 | Recurso | Capacidad semanal | Cantidad |
 | -- | -- | -- |
