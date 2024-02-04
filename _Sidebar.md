@@ -11,6 +11,6 @@
 * [EDT](Semana-2-‐-EDT).
 * Objetivos, restricciones e Historias de usuario de arq.
 * [Estrategia de pruebas](Semana-2-‐-Estrategia-de-pruebas).
-* Visión de arquitectura.
+* [Visión de arquitectura](Semana-2-‐-visión-de-arquitectura).
 
 # Semana 3
