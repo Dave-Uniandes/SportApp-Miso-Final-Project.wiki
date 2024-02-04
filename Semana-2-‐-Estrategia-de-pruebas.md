@@ -1,1 +1,23 @@
 # Documento estrategia de pruebas
+
+### Aplicación bajo pruebas
+
+1.1. **Nombre de la aplicación:** SportAPP.
+1.2. **Versión:** 1.0.0
+1.3. **Descripción:** 
+1.4. **Funcionaldiades core:**
+1.5. **Diagrama arquitectura**: [Diagrama de arquitectura SportApp]()
+1.6. **Diagrama de context**: [Diagrama de arquitectura SportApp]()
+1.7. **Modelo de datos**: [Diagrama de arquitectura SportApp]()
+1.8. **Modelo de GUI**: [Diagrama de arquitectura SportApp]() 
+
+### Contexto de la estrategia de pruebas.
+
+2.1. **Objetivos:**
+2.2. **Duración de la iteración de pruebas:**
+2.3. **Presupuesto de pruebas:**
+2.3.1. **Recursos humanos:**
+2.3.2. **Recursos compuacionales:**
+2.3.3. **Recursos económicos para la contratación de servicios/personal:**
+2.4. **TNT (Técnicas, niveles y tipos) de pruebas:**
+2.5. **Distribución de esfuerzo:**
