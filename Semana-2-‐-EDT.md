@@ -5,4 +5,6 @@ La Estructura de Desglose del Trabajo (EDT) es una herramienta esencial para la 
 ### Representación gráfica EDT
 ![EDT](https://github.com/Dave-Uniandes/SportApp-Miso-Final-Project/assets/111661828/e62f8b22-2638-489e-a87a-cd1e9c8a447a)
 
+**Podrás descargar el documento elaborado en draw.io dando [clic aquí](https://uniandes-my.sharepoint.com/:u:/g/personal/c_tovarb_uniandes_edu_co/EZ7bBLz-ssZPq7N4v9BM-tEB6XJcJyzYMxDMzT6YVr-LCQ?e=bfVGQN)**
+
 ### Representación tabular EDT
