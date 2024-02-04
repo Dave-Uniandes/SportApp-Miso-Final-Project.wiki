@@ -64,3 +64,12 @@ Para SportApp, la latencia es importante ya que para las funcionalidades asociad
 
 * **Escalabilidad:**
 Para SportApp, la escalabilidad es un punto clave en la aplicación ya que debe ajustar la infraestructura dependiendo el tipo de evento y permitir la concurrencia de usuarios necesaria para cada situación.
+
+## backlog arquitectura.
+
+| TIPO | NOMBRE | DESCRIPCION | LINK |
+| -- | -- | -- | -- |
+| EPICA | ARQUITECTURA | Historias de usuario asociadas a atributos de calidad para la aplicación SportApp: Escalabilidad, Disponibilidad, Confidencialidad, Integridad, Flexibilidad, Latencia | [LINK EPICA JIRA](https://carlos-augusto-tovar-bonilla.atlassian.net/browse/MS-21) |
+| HU ARQ. | Replicación de instancias en diferentes AZ (disponibilidad) | COMO deportista, CUANDO ingrese a la aplicación DADO QUE este opera normalmente QUIERO hacer uso de la aplicación PARA monitorear mis entrenamientos ESTO DEBE SUCEDER el 99,99% de las veces | [LINK HU 23 JIRA](https://carlos-augusto-tovar-bonilla.atlassian.net/browse/MS-23) |
+| HU ARQ. | Implementación gateway (integridad) | COMO deportista, CUANDO edite mis datos en la aplicación DADO QUE esta opera con normalidad QUIERO que se confirme mi identidad PARA que solo yo pueda modificar mis datos ESTO DEBE SUCEDER el 100% de las veces | [LINK HU 25 JIRA](https://carlos-augusto-tovar-bonilla.atlassian.net/browse/MS-25) |
+| HU ARQ. | Balanceador de carga (latencia) | COMO deportista, CUANDO consulte eventos en la aplicación DADO QUE esta opera con normalidad QUIERO poder ver la información y el lugar en el que ocurre el evento PARA informarme de los eventos y asistir ESTO DEBE SUCEDER en menos de 2 segundos | [LINK HU 27 JIRA](https://carlos-augusto-tovar-bonilla.atlassian.net/browse/MS-27) |
