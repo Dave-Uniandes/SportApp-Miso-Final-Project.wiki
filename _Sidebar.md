@@ -8,9 +8,9 @@
 # Semana 2
 
 * [Index](Semana-2).
-* EDT.
+* [EDT](Semana-2-‐-EDT).
 * Objetivos, restricciones e Historias de usuario de arq.
-* Estrategia de pruebas.
+* [Estrategia de pruebas](Semana-2-‐-Estrategia-de-pruebas).
 * Visión de arquitectura.
 
 # Semana 3
