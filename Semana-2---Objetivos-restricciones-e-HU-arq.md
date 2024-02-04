@@ -62,5 +62,5 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 * **Latencia:**
 Para SportApp, la latencia es importante ya que para las funcionalidades asociadas al registro y al monitoreo se espera una respuesta rápida por parte de la aplicación.
 
-* ** Escalabilidad: **
+* **Escalabilidad:**
 Para SportApp, la escalabilidad es un punto clave en la aplicación ya que debe ajustar la infraestructura dependiendo el tipo de evento y permitir la concurrencia de usuarios necesaria para cada situación.
