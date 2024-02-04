@@ -51,6 +51,8 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 
 | item | unidad | Costo unitario |
 | -- | -- | -- |
+| -- | -- | -- |
+
 
 <br/><br/>
 2.4. **TNT (Técnicas, niveles y tipos) de pruebas:** <br/><br/>
