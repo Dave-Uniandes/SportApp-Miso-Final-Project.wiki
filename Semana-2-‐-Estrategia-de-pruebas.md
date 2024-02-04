@@ -18,10 +18,9 @@
 * Cálculos de entrenamiento para cumplimiento de objetivos.
 * Recordatorio de entranmientos.
 
-**1.5.** **Diagrama arquitectura**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura). <br/><br/>
+**1.5.** **Diagrama arquitectura**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura#modelo-de-componentes). <br/><br/>
 **1.6.** **Diagrama de contexto**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura#modelo-de-contexto). <br/><br/>
-**1.7.** **Modelo de datos**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura). <br/><br/>
-**1.8.** **Modelo de GUI**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura). <br/><br/>
+**1.7.** **Modelo de datos**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura#modelo-de-dominio). <br/><br/>
 
 ### Contexto de la estrategia de pruebas.
 
