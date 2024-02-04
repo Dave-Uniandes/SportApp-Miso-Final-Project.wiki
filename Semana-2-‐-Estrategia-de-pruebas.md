@@ -25,8 +25,14 @@
 
 ### Contexto de la estrategia de pruebas.
 
-2.1. **Objetivos:**
-2.2. **Duración de la iteración de pruebas:**
+2.1. **Objetivos:** Los objetivos a alcanzar en el periodo de pruebas se listan a continuación : <br/>
+
+* Realizar pruebas exploratorias sobre las funcionalidades liberadas.
+* Realizar pruebas automatizadas sobre la GUI.
+* Construir pruebas E2E verificando las funcionalidades de la plataforma, para diversificar las pruebas y lograr una cobertura de escenarios alta. 
+* Realizar pruebas unitarias al 90% sobre los componentes garantizando la calidad de código.
+
+2.2. **Duración de la iteración de pruebas: 14 Semanas**
 2.3. **Presupuesto de pruebas:**
 2.3.1. **Recursos humanos:**
 2.3.2. **Recursos compuacionales:**
