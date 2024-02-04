@@ -44,11 +44,12 @@ A continuación se detalla el presupuesto empleado en el proyecto. <br/><br/>
 * Cloudfront.
 * Bucket S3.
 * Base de datos DynamoDB.
+<br/><br/>
 2.3.3. **Recursos económicos para la contratación de servicios/personal:** <br/><br/>
 
 | item | unidad | Costo unitario |
 | -- | -- | -- |
 
-
+<br/><br/>
 2.4. **TNT (Técnicas, niveles y tipos) de pruebas:** <br/><br/>
 2.5. **Distribución de esfuerzo:** <br/><br/>
