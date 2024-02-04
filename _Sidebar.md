@@ -9,7 +9,7 @@
 
 * [Index](Semana-2).
 * [EDT](Semana-2-‐-EDT).
-* Objetivos, restricciones e Historias de usuario de arq.
+* [Objetivos, restricciones e Historias de usuario de arq](Semana-2---Objetivos-restricciones-e-HU-arq).
 * [Estrategia de pruebas](Semana-2-‐-Estrategia-de-pruebas).
 * [Visión de arquitectura](Semana-2-‐-visión-de-arquitectura).
 
