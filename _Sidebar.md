@@ -1,7 +1,7 @@
 
 # Semana 1
 
-* [Conformación equipo]() 
+* [Conformación equipo](/) 
 * [Épicas](EPICAS).
 * [Link documentos Entrega semana](links-entrega-1).
 
