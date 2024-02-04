@@ -2,7 +2,7 @@
 
 ### Aplicación bajo pruebas
 
-**1.1.** **Nombre de la aplicación:** SportAPP. </br>
+**1.1.** **Nombre de la aplicación:** SportAPP. <br/>
 **1.2.** **Versión:** 1.0.0  </br>
 **1.3.** **Descripción:**   </br>
 **1.4.** **Funcionaldiades core:**  </br>
