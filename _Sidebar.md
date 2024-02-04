@@ -1,6 +1,7 @@
+# [Equipo] (wiki)
+
 # Semana 1
 
-* Index.
 * [Épicas](EPICAS).
 * Link documentos Entrega semana.
 
