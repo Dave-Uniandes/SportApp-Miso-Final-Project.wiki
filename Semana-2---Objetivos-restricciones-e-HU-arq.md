@@ -38,7 +38,29 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 | Justificación para esta restricción | El recaudo de dinero proveniente de inversión de riesgo <br/><br/> Presupuesto asignado al proyecto |  
 | Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Producto mínimo viable<br/><br/>Reutilización de funcionalidades<br/><br/>Bajo acoplamiento<br/><br/>Uso de componentes externos |
 
-
 ## Restricciones de tecnología.
 
+| Ítem | Descripción |
+|-- | --|
+|Descripción de la restricción | La disponibilidad del sistema de monitoreo debe ser 7x24x365 |
+|Usuario que expresa esta restricción | Directivos Sport App. |
+|Justificación para esta restricción | Se quiere impulsar la plataforma a través de eventos deportivos, por lo cual debe estar disponible en todo momento. |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Escalabilidad <br/><br/> Concurrencia <br/><br/> Monitoreo |
+
+***
+
+| Ítem | Descripción |
+|-- | --|
+|Descripción de la restricción | La recomendación de eventos y lugares donde ocurren debe realizarse en menos de 2 segundos |
+|Usuario que expresa esta restricción | Directivos Sport App. |
+|Justificación para esta restricción | Se quiere impulsar la plataforma a través de eventos deportivos, por lo cual la consulta a estos eventos debe ser de forma ágil. |
+|Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Disponibilidad <br/><br/> Latencia |
+
+
 ## Requisitos de calidad.
+
+* **Latencia:**
+Para SportApp, la latencia es importante ya que para las funcionalidades asociadas al registro y al monitoreo se espera una respuesta rápida por parte de la aplicación.
+
+* ** Escalabilidad:**
+Para SportApp, la escalabilidad es un punto clave en la aplicación ya que debe ajustar la infraestructura dependiendo el tipo de evento y permitir la concurrencia de usuarios necesaria para cada situación.
