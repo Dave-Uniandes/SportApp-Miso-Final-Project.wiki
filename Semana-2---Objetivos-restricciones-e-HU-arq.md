@@ -5,14 +5,14 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 ## Objetivos de negocio.
 
 
-OBJETIVO 			DE NEGOCIO
+|OBJETIVO DE NEGOCIO|
 |-- | --|
-Descripción del objetivo | Alimentación sana y en línea con el deporte, enfocada en los alimentos disponibles en la región que habita cada participante.
-Tiempo de cumplimiento | 16 Semanas
-Mejora esperada al negocio | Mejorar la experiencia de usuario, brindando una mejor asesoría teniendo en cuenta la ubicación geográfica y los recursos alimenticios.
+Descripción del objetivo | Alimentación sana y en línea con el deporte, enfocada en los alimentos disponibles en la región que habita cada participante.|
+Tiempo de cumplimiento | 16 Semanas|
+Mejora esperada al negocio | Mejorar la experiencia de usuario, brindando una mejor asesoría teniendo en cuenta la ubicación geográfica y los recursos alimenticios.|
 Cómo considera que pueda afectar la arquitectura del sistema este objetivo | 
 * Múltiples tipos de parametrización según la ubicación geográfica. 
-* Permisos de acceso a geolocalización en los dispositivos.
+* Permisos de acceso a geolocalización en los dispositivos.|
 
 
 
