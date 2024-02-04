@@ -68,6 +68,6 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 | AWS ECS GB Memoria | 4GB por 300H | 0,004445 | 1.4 |
 | -- | -- | TOTAL | 12.4 USD |
 
-<br/><br/>
+<br/>
 2.4. **TNT (Técnicas, niveles y tipos) de pruebas:** <br/><br/>
 2.5. **Distribución de esfuerzo:** <br/><br/>
