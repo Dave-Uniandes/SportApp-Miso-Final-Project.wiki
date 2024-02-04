@@ -4,7 +4,7 @@
 
 **1.1.** **Nombre de la aplicación:** SportAPP. <br/>
 **1.2.** **Versión:** 1.0.0. <br/>
-**1.3.** **Descripción:**   . <br/>
+**1.3.** **Descripción:** SportApp es una aplicación cuyo objetivo principal es liderar el mercado de aplicaciones de salud y bienestar dirigidas a usuarios latinoamericanos, brindando herramientas completas y personalizadas. SportApp, con su interfaz fácil de usar y contenido adaptado, permite a los usuarios registrar actividades físicas, establecer metas y recibir consejos para mejorar su rendimiento y bienestar general. Todo esto está diseñado para acompañarlos en su camino hacia un estilo de vida más saludable y activo. <br/>
 **1.4.** **Funcionalidades core:**  A continuación se listan las funcionalidades core. <br/>
 
 * Registro de deportistas
