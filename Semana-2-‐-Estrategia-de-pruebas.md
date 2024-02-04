@@ -70,17 +70,24 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 
 2.4.** TNT (Técnicas, niveles y tipos) de pruebas: **<br/><br/>
 
-Pruebas | Esfuerzo | Recurso |
+
+
+2.5. **Distribución de esfuerzo:** <br/><br/>
+
+| Recurso | Capacidad semanal | Cantidad |
+| -- | -- | -- |
+| Desarrollador Senior | 12 Horas | 3 |
+| Automatizador de pruebas | 12 Horas | 1 |
+
+|Pruebas | Esfuerzo | Recurso |
 -- | -- | -- | 
-Pruebas Exploratorias | 2H/S | Automatizador de pruebas. |  
-Pruebas Manuales | 2H/S | Desarrollador Senior |
-Pruebas Rippers | 1H/S | Automatizador de pruebas. | 
-Pruebas Unitarias | 4H/S | Desarrollador Senior |
-Pruebas E2E | 4H/S | Automatizador de pruebas |
+|Pruebas Exploratorias | 2H/S | Automatizador de pruebas. |  
+|Pruebas Manuales | 2H/S | Desarrollador Senior |
+|Pruebas Rippers | 1H/S | Automatizador de pruebas. | 
+|Pruebas Unitarias | 4H/S | Desarrollador Senior |
+|Pruebas E2E | 4H/S | Automatizador de pruebas |
 
 **COMPONENTES:** a continuación se detallan los componentes impactados por las pruebas. <br/>
 <br/>&nbsp; *Interfaz WEB:* para la interfaz web aplican todos los tipos de pruebas descritos en la tabla anterior. <br/>
 <br/>&nbsp; *Interfaz MOBILE:* para la interfaz web aplican todos los tipos de pruebas descritos en la tabla anterior. <br/>
 <br/>&nbsp; *Servicios BACKEND:* para la servicios BACKEND, únicamente aplican pruebas unitarias y manuales. <br/>
-
-2.5. **Distribución de esfuerzo:** <br/><br/>
