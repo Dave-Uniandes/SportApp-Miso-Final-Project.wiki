@@ -1,10 +1,10 @@
 # Visión de arquitectura
 
-1. Problema de negocio a resolver
-2. Stakeholders
-3. Riesgos
-4. Restricciones de negocio y tecnología
-5. Esfuerzo estimado para construcción de la aplicación: Se estima que para la construcción de la aplicación se cuenta con 14 semanas de desarrollo incluyendo un equipo compuesto por 4 desarrolladores.
+**1. Problema de negocio a resolver:**
+**2. Stakeholders:**
+**3. Riesgos:**
+**4. Restricciones de negocio y tecnología:**
+**5. Esfuerzo estimado para construcción de la aplicación:** Se estima que para la construcción de la aplicación se cuenta con 14 semanas de desarrollo incluyendo un equipo compuesto por 4 desarrolladores.
 
 ### Modelo de contexto 
 ![DIAGRAMA_CONTEXTO](https://github.com/Dave-Uniandes/SportApp-Miso-Final-Project/assets/111661828/1d255520-030e-4d94-a3ea-e04851f23cd1)
