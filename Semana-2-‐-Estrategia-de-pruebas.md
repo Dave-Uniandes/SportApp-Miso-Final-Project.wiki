@@ -38,21 +38,36 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 
 &nbsp;2.3.1. **Recursos humanos:** <br/>
 * 3 Desarrolladores Senior (12 H/S).
-* 1 Automatizador de pruebas capacidad (12 H/S). <br/>
+* 1 Automatizador de pruebas (12 H/S). <br/>
 
 &nbsp;2.3.2. **Recursos computacionales:** <br/>
 * Amazon API Gateway.
 * 1 Cluster de ECS con Fargate.
-* Cloudfront.
 * Bucket S3.
 * Base de datos DynamoDB. <br/>
 
 &nbsp;2.3.3. **Recursos económicos para la contratación de servicios/personal:** <br/>
 
-| item | unidad | Costo unitario |
-| -- | -- | -- |
-| -- | -- | -- |
+*Recursos HUmanos*
 
+| item | unidad | Costo total |
+| -- | -- | -- | -- |
+| Desarrollador Senior | 3 | 0 |
+| Automatizador de pruebas | 1 | 0 |
+| &nbsp; | TOTAL | 0 |
+
+Según la volumetría estimado y la naturaleza del proyecto se asume el uso de la capa gratuita para los servicios de AWS, con excepción del cluster de ECS.
+
+*Recursos computacionales*
+
+| item | unidades requeridas | costo unitario | Costo total |
+| -- | -- | -- | -- |
+| AWS API Gateway | 1M request | 0 | 0 |
+| AWS S3 Bucket | 2000 HTTP GET | 0 | 0 |
+| AWS Dynamo DB | 25 Unidades RW | 0 | 0 |
+| AWS ECS Vcpu | 2Vcpu por 300H | 0,04048 | 12.15 |
+| AWS ECS GB Memoria | 4GB por 300H | 0,004445 | 1.4 |
+| -- | -- | TOTAL | 12.4 USD |
 
 <br/><br/>
 2.4. **TNT (Técnicas, niveles y tipos) de pruebas:** <br/><br/>
