@@ -28,9 +28,9 @@
 **2.1.** **Objetivos:** Los objetivos a alcanzar en el periodo de pruebas se listan a continuación : <br/>
 
 * Realizar pruebas exploratorias sobre las funcionalidades liberadas.
-* Realizar pruebas automatizadas sobre la GUI.
 * Construir pruebas E2E verificando las funcionalidades de la plataforma, para diversificar las pruebas y lograr una cobertura de escenarios alta. 
 * Realizar pruebas unitarias al 90% sobre los componentes garantizando la calidad de código.
+* Realizar pruebas de reconocimiento usando rippers con el objetivo de encontrar bugs o fallas del sistema.
 
 **2.2.** **Duración de la iteración de pruebas:** 14 Semanas <br/><br/>
 **2.3.** **Presupuesto de pruebas:** <br/><br/>
@@ -69,6 +69,14 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 | -- | -- | TOTAL | 12.4 USD |
 
 **2.4.** **TNT (Técnicas, niveles y tipos) de pruebas:** <br/><br/>
+
+Nivel | Tipo | Técnica | Objetivo
+-- | -- | -- | --
+Sistema | Caja negra | GUI Ripping (Pruebas de reconocimiento) | Validar bajo escenarios aleatorios/ reales que el sistema se comporte de manera adecuada y así detectar defectos y que cumpla con los requerimientos.
+Unidad | Caja blanca | API de automatización | Utilizar estas pruebas para la validación del código a un nivel de mayor granularidad.
+Aceptación | Caja negra | Manual | Comprobar los flujos que los scripts de automatización no alcancen a cubrir.
+Aceptación | Caja negra | E2E | Realizar pruebas que permitan verificar los casos de uso alineados con los objetivos de negocio de la aplicación.
+Exploración | Caja negra | Manual | Conocer la aplicación que se va a estar bajo pruebas para tener un primer acercamiento, encontrar bugs y generar documentación a partir de lo encontrado.
 
 **2.5.** **Distribución de esfuerzo:** <br/><br/>
 
