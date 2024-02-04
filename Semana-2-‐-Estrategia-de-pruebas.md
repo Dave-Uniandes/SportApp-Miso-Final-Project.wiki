@@ -56,9 +56,8 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 | Automatizador de pruebas | 1 | 0 |
 | &nbsp; | TOTAL | 0 |
 
-Según la volumetría estimado y la naturaleza del proyecto se asume el uso de la capa gratuita para los servicios de AWS, con excepción del cluster de ECS.
 
-*Recursos computacionales*
+*Recursos computacionales:* según la volumetría estimado y la naturaleza del proyecto se asume el uso de la capa gratuita para los servicios de AWS, con excepción del cluster de ECS.
 
 | item | unidades requeridas | costo unitario | Costo total |
 | -- | -- | -- | -- |
