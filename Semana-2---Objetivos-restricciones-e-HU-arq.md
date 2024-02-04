@@ -4,7 +4,7 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 
 ## Objetivos de negocio.
 
-| Item | Descripción |
+| Ítem | Descripción |
 |-- | --|
 | Descripción del objetivo | Alimentación sana y en línea con el deporte, enfocada en los alimentos disponibles en la región que habita cada participante.|
 | Tiempo de cumplimiento | 16 Semanas|
@@ -13,7 +13,7 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
  
 ***
 
-| Item | Descripción |
+| Ítem | Descripción |
 |-- | --|
 | Descripción del objetivo | Los usuarios reciben recomendaciones sobre planes deportivos y alimenticios de acuerdo a país de residencia, condiciones fisiológicas y deporte de preferencia |
 | Tiempo de cumplimiento | 16 Semanas |
@@ -21,6 +21,23 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 | Cómo considera que pueda afectar la arquitectura del sistema este objetivo | Escalabilidad <br/><br/> Alta disponibilidad <br/><br/>	 		 Concurrencia de usuarios |
 
 ## Restricciones de negocio.
+
+| Ítem | Descripción |
+|-- | -- |
+| Descripción de la restricción | Límite del equipo de desarrollo a 4 personas. |
+| Usuario que expresa esta restricción | Directivos SportApp |
+| Justificación para esta restricción | Presupuesto limitado para un equipo de 4 personas por 16 semanas. |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Desacoplamiento <br/><br/> Reutilización de componentes <br/><br/> Pocos requerimientos no funcionales |
+
+***
+
+| Ítem | Descripción |
+|-- | --|
+| Descripción de la restricción | Tiempo de ejecución del proyecto 16 semanas |
+| Usuario que expresa esta restricción | Directivos Sport App.|
+| Justificación para esta restricción | El recaudo de dinero proveniente de inversión de riesgo <br/><br/> Presupuesto asignado al proyecto |  
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Producto mínimo viable<br/><br/>Reutilización de funcionalidades<br/><br/>Bajo acoplamiento<br/><br/>Uso de componentes externos |
+
 
 ## Restricciones de tecnología.
 
