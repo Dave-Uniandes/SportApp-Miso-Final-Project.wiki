@@ -3,7 +3,7 @@
 
 * [Conformación equipo]() 
 * [Épicas](EPICAS).
-* Link documentos Entrega semana.
+* [Link documentos Entrega semana](links-entrega-1).
 
 # Semana 2
 
