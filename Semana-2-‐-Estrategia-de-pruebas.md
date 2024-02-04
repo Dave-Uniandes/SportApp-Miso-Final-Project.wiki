@@ -35,19 +35,19 @@
 2.2. **Duración de la iteración de pruebas:** 14 Semanas <br/><br/>
 2.3. **Presupuesto de pruebas:** <br/><br/>
 A continuación se detalla el presupuesto empleado en el proyecto. 
-<br/><br/>
-2.3.1. **Recursos humanos:** <br/><br/>
+
+&nbsp;2.3.1. **Recursos humanos:** <br/><br/>
 * 3 Desarrolladores Senior (12 H/S).
-* 1 Automatizador de pruebas capacidad (12 H/S).
-<br/><br/>
-2.3.2. **Recursos computacionales:** <br/><br/>
+* 1 Automatizador de pruebas capacidad (12 H/S). <br/>
+
+&nbsp;2.3.2. **Recursos computacionales:** <br/><br/>
 * Amazon API Gateway.
 * 1 Cluster de ECS con Fargate.
 * Cloudfront.
 * Bucket S3.
-* Base de datos DynamoDB.
-<br/><br/>
-2.3.3. **Recursos económicos para la contratación de servicios/personal:** <br/><br/>
+* Base de datos DynamoDB. <br/>
+
+&nbsp;2.3.3. **Recursos económicos para la contratación de servicios/personal:** <br/><br/>
 
 | item | unidad | Costo unitario |
 | -- | -- | -- |
