@@ -1,5 +1,11 @@
 # Visión de arquitectura
 
+### Problema de negocio a resolver
+### Stakeholders
+### Riesgos
+### Restricciones de negocio y tecnología
+### Esfuerzo estimado para construcción de la aplicación.
+
 ### Modelo de contexto 
 ![DIAGRAMA_CONTEXTO](https://github.com/Dave-Uniandes/SportApp-Miso-Final-Project/assets/111661828/1d255520-030e-4d94-a3ea-e04851f23cd1)
 
