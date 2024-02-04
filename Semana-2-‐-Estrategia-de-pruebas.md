@@ -48,7 +48,7 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 
 &nbsp;2.3.3. **Recursos económicos para la contratación de servicios/personal:** <br/>
 
-*Recursos HUmanos*
+*Recursos Humanos*
 
 | item | unidad | Costo total |
 | -- | -- | -- |
