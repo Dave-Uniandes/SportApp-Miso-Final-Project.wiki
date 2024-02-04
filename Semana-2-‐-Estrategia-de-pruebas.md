@@ -31,6 +31,7 @@
 * Construir pruebas E2E verificando las funcionalidades de la plataforma, para diversificar las pruebas y lograr una cobertura de escenarios alta. 
 * Realizar pruebas unitarias al 90% sobre los componentes garantizando la calidad de código.
 * Realizar pruebas de reconocimiento usando rippers con el objetivo de encontrar bugs o fallas del sistema.
+* Construir escenarios de pruebas manuales, que permitan garantizar el correcto flujo de las funcionalidades.
 
 **2.2.** **Duración de la iteración de pruebas:** 14 Semanas <br/><br/>
 **2.3.** **Presupuesto de pruebas:** <br/><br/>
