@@ -51,7 +51,7 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 *Recursos HUmanos*
 
 | item | unidad | Costo total |
-| -- | -- | -- | -- |
+| -- | -- | -- |
 | Desarrollador Senior | 3 | 0 |
 | Automatizador de pruebas | 1 | 0 |
 | &nbsp; | TOTAL | 0 |
