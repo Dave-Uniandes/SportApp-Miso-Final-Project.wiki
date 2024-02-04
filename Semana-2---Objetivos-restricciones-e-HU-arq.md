@@ -4,8 +4,6 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 
 ## Objetivos de negocio.
 
-
-| OBJETIVO DE NEGOCIO |
 |--|--|
 
 | Descripción del objetivo | Alimentación sana y en línea con el deporte, enfocada en los alimentos disponibles en la región que habita cada participante.|
