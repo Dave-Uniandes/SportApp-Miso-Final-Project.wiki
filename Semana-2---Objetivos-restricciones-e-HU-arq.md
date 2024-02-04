@@ -4,7 +4,6 @@ Este documento establece los objetivos, restricciones y requisitos de calidad pa
 
 ## Objetivos de negocio.
 
-|--|--|
 
 | Descripción del objetivo | Alimentación sana y en línea con el deporte, enfocada en los alimentos disponibles en la región que habita cada participante.|
 | Tiempo de cumplimiento | 16 Semanas|
