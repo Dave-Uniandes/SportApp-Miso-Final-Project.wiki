@@ -32,7 +32,7 @@
 * Construir pruebas E2E verificando las funcionalidades de la plataforma, para diversificar las pruebas y lograr una cobertura de escenarios alta. 
 * Realizar pruebas unitarias al 90% sobre los componentes garantizando la calidad de código.
 
-2.2. **Duración de la iteración de pruebas: 14 Semanas** <br/><br/>
+2.2. **Duración de la iteración de pruebas: 14 Semanas <br/><br/>
 2.3. **Presupuesto de pruebas:** <br/><br/>
 2.3.1. **Recursos humanos:** <br/><br/>
 2.3.2. **Recursos compuacionales:** <br/><br/>
