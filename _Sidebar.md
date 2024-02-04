@@ -6,7 +6,7 @@
 
 # Semana 2
 
-* Index.
+* [Index](Semana-2).
 * EDT.
 * Objetivos, restricciones e Historias de usuario de arq.
 * Estrategia de pruebas.
