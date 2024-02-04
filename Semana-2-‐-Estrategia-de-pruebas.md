@@ -68,7 +68,6 @@ A continuación se detalla el presupuesto empleado en el proyecto.
 | AWS ECS GB Memoria | 4GB por 300H | 0,004445 | 1.4 |
 | -- | -- | TOTAL | 12.4 USD |
 
-<br/>
 2.4.** TNT (Técnicas, niveles y tipos) de pruebas: **<br/><br/>
 
 Pruebas | Esfuerzo | Recurso |
@@ -78,7 +77,7 @@ Pruebas Manuales | 2H/S | Desarrollador Senior |
 Pruebas Rippers | 1H/S | Automatizador de pruebas. | 
 Pruebas Unitarias | 4H/S | Desarrollador Senior |
 Pruebas E2E | 4H/S | Automatizador de pruebas |
-<br/>
+
 **COMPONENTES:** a continuación se detallan los componentes impactados por las pruebas. <br/>
 <br/>&nbsp; *Interfaz WEB:* para la interfaz web aplican todos los tipos de pruebas descritos en la tabla anterior. <br/>
 <br/>&nbsp; *Interfaz MOBILE:* para la interfaz web aplican todos los tipos de pruebas descritos en la tabla anterior. <br/>
