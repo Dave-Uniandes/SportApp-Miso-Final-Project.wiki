@@ -5,13 +5,19 @@
 **1.1.** **Nombre de la aplicación:** SportAPP. <br/>
 **1.2.** **Versión:** 1.0.0. <br/>
 **1.3.** **Descripción:**   . <br/>
-**1.4.** **Funcionaldiades core:**  A continuación se listan las funcionalidades core. <br/>
+**1.4.** **Funcionalidades core:**  A continuación se listan las funcionalidades core. <br/>
 
 * Registro de deportistas
 * Registro de terceros
-* Registro de servicios de terceros
-* Uso de servicios de terceros
-* Programación de eventos
+* Registro y uso de servicios de terceros
+* Programación y logistica de eventos
+* Registro de entrenamientos
+* Modelo de suscripción, adquisición de planes.
+* Perfilamiento de clientes.
+* Recopilación de datos de ejecución de ejercicios.
+* Cálculos de entrenamiento para cumplimiento de objetivos.
+* Recordatorio de entranmientos.
+
 
 **1.5.** **Diagrama arquitectura**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura). <br/>
 **1.6.** **Diagrama de context**: [Diagrama de arquitectura SportApp](Semana-2-‐-visión-de-arquitectura). <br/>
